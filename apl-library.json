@@ -1,20 +1,20 @@
 {
-  "name": "prediction_metrics_backtester",
-  "package": "prediction-metrics-backtester",
-  "version": "1.0.0",
-  "title": "مكتبة prediction_metrics_backtester — مكتبة prediction_metrics_backtesting للغة APL للغة APL",
-  "description": "مكتبة prediction_metrics_backtesting للغة APL. كلمات عربية للغة APL تلف حزمة prediction_metrics_backtesting.",
-  "entry": "prediction_metrics_backtester_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "prediction-metrics-backtester"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "prediction_metrics_backtester"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-prediction_metrics_backtester"
+ "name": "prediction_metrics_backtester",
+ "package": "prediction-metrics-backtester",
+ "version": "1.0.0",
+ "title": "مكتبة prediction_metrics_backtester للغة APL",
+ "description": "مكتبة prediction_metrics_backtesting للغة APL. كلمات عربية للغة APL تلف حزمة prediction_metrics_backtesting.",
+ "entry": "prediction_metrics_backtester_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "prediction-metrics-backtester"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "prediction_metrics_backtester"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-prediction_metrics_backtester"
 }
